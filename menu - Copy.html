@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हमारी खास पेशकश</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Base styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; 
+        }
+        
+        /* Shine Effect for Title */
+        .shine-effect {
+            background-image: linear-gradient(to right, #FF9933, #FFFFFF, #138808);
+            background-size: 200% 100%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 4s linear infinite;
+        }
+        @keyframes shine {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        /* Button Glows */
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 5px #a8a8a8, 0 0 10px #a8a8a8, 0 0 15px #a8a8a8; }
+            50% { box-shadow: 0 0 10px #10B981, 0 0 20px #10B981, 0 0 30px #10B981; }
+        }
+        .animate-pulse-glow { animation: pulse-glow 2s infinite ease-in-out; }
+
+        @keyframes pulse-glow-blue {
+            0%, 100% { box-shadow: 0 0 5px #a8a8a8, 0 0 10px #a8a8a8, 0 0 15px #a8a8a8; }
+            50% { box-shadow: 0 0 10px #3B82F6, 0 0 20px #3B82F6, 0 0 30px #3B82F6; }
+        }
+        .animate-pulse-glow-blue { animation: pulse-glow-blue 2s infinite ease-in-out; }
+        
+        /* ------------------- CARD STYLES ------------------- */
+        
+        /* Reusable Style for ALL item Image Containers (New, Custom Style) */
+        .item-image-container {
+            width: 100%;
+            height: 180px; /* Consistent height for images */
+            background-size: cover;
+            background-position: center;
+            border-radius: 12px 12px 0 0; /* Rounded top corners */
+            position: relative;
+            /* Optional: Add a slight dark overlay for better badge contrast */
+            box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.1); 
+        }
+
+        /* Simple helper for twinkle effect on offers */
+        .twinkle-effect {
+            animation: twinkle 1.5s infinite ease-in-out;
+        }
+        @keyframes twinkle {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 sm:p-8 relative">
+
+    <!-- Fixed Trial Button (Left Side, Center) -->
+    <a href="Trial.html" class="fixed left-0 top-1/2 transform -translate-y-1/2 z-50 bg-blue-500 text-white font-bold py-3 px-4 rounded-r-full shadow-lg transition-transform hover:scale-105 animate-pulse-glow-blue">
+        ट्रायल के लिए
+    </a>
+
+    <!-- Fixed Order Now Button (Right Side, Center) -->
+    <a href="Order.html" class="fixed right-0 top-1/2 transform -translate-y-1/2 z-50 bg-green-500 text-white font-bold py-3 px-4 rounded-l-full shadow-lg transition-transform hover:scale-105 animate-pulse-glow">
+        ऑर्डर करें अभी
+    </a>
+
+    <!-- Main Container -->
+    <div class="max-w-6xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden">
+        
+        <!-- Tiranga Patti -->
+        <div class="h-2 bg-gradient-to-r from-orange-500 via-white to-green-500"></div>
+        
+        <!-- Header Section -->
+        <header class="p-6">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+                <!-- Nav Links -->
+                <div class="flex items-center gap-2 p-2 rounded-full bg-slate-200">
+                    <nav class="font-bold text-gray-700 text-lg">
+                        <a href="index.html" class="inline-block px-2 transition-transform hover:scale-105">होम</a>
+                        <a href="Order.html" class="inline-block px-2 transition-transform hover:scale-105">ऑर्डर करें</a>
+                    </nav>
+                </div>
+                
+                <!-- Vocal for Local Logo -->
+                <div class="text-right text-sm leading-none font-bold">
+                    <span class="text-orange-500 text-sm">Vocal</span>
+                    <br class="hidden sm:inline">
+                    <span class="text-gray-400 font-bold opacity-70">for</span>
+                    <br class="hidden sm:inline">
+                    <span class="text-green-500 text-sm">Local</span>
+                </div>
+            </div>
+            
+            <!-- Main Menu Title -->
+            <h1 class="text-3xl sm:text-4xl font-bold text-gray-800 text-center mt-4 shine-effect">
+                हमारी ख़ास पेशकश
+            </h1>
+            <p class="text-center text-sm sm:text-lg text-gray-500 mt-2 leading-tight">
+                हमारा हर दिन का खास मेनू।
+            </p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="p-6 sm:p-10">
+            <!-- Tiffin Plans (2x2 Layout on medium screens and up) -->
+            <section class="mb-8">
+                <h2 class="text-2xl sm:text-3xl font-semibold text-gray-800 mb-6 border-b-2 pb-2 text-center">टिफिन प्लान्स</h2>
+                <!-- GRID: md:grid-cols-2 for 2x2 layout -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6">
+                    
+                    <!-- 1. बेसिक टिफिन (BasicTiffin_ID) -->
+                    <div class="rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02]">
+                        <!-- Google Drive File ID: 18x1p55r1ruzZzBYA__Gvr34yuR30geEeb1p -->
+                        <div class="item-image-container" style="background-image: url('https://drive.google.com/uc?export=view&id=18x1p55r1ruzZzBYA__Gvr34yuR30geEeb1p');">
+                            <!-- Badge Overlay (Name - BOTTOM LEFT) -->
+                            <div class="absolute bottom-0 left-0 bg-pink-600 text-white font-bold px-3 py-1 text-base rounded-tr-lg shadow-lg">
+                                बेसिक टिफिन
+                            </div>
+                            <!-- Price on the image itself (TOP RIGHT) -->
+                            <div class="absolute top-3 right-3 bg-white/90 text-green-700 font-extrabold px-3 py-1 rounded-full text-xl shadow-lg">
+                                ₹60
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <!-- Details -->
+                            <p class="text-base font-semibold text-gray-800">रोटी (4), दाल, एक सब्ज़ी, चावल, सलाद</p>
+                            <p class="text-sm text-gray-500 mt-1">प्रति टिफिन</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 2. स्टैंडर्ड टिफिन (StandardTiffin_ID) -->
+                    <div class="rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02]">
+                        <!-- Google Drive File ID: 1uwnbEOYuuu8Qe18pq7rlE1H5HObJQQqw -->
+                        <div class="item-image-container" style="background-image: url('https://drive.google.com/uc?export=view&id=1uwnbEOYuuu8Qe18pq7rlE1H5HObJQQqw');">
+                            
+                            <!-- Name Badge Overlay (BOTTOM RIGHT) -->
+                            <div class="absolute bottom-0 right-0 bg-yellow-600 text-white font-bold px-3 py-1 text-base rounded-tl-lg shadow-lg">
+                                स्टैंडर्ड टिफिन
+                            </div>
+
+                            <!-- Price on the image itself (TOP LEFT) -->
+                            <div class="absolute top-3 left-3 bg-white/90 text-green-700 font-extrabold px-3 py-1 rounded-full text-xl shadow-lg">
+                                ₹80
+                            </div>
+
+                        </div>
+                        <div class="p-4 bg-white">
+                            <!-- Details -->
+                            <p class="text-base font-semibold text-gray-800">रोटी (6), दाल, दो सब्ज़ियाँ, चावल, सलाद, अचार</p>
+                            <p class="text-sm text-gray-500 mt-1">प्रति टिफिन</p>
+                        </div>
+                    </div>
+
+                    <!-- 3. प्रीमियम टिफिन (PremiumTiffin_ID) -->
+                    <div class="rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02]">
+                        <!-- Google Drive File ID: 1WmN8L9eD_Bp0DCTCwveeTbWkQ8ybkuzf -->
+                        <div class="item-image-container" style="background-image: url('https://drive.google.com/uc?export=view&id=1WmN8L9eD_Bp0DCTCwveeTbWkQ8ybkuzf');">
+                            <!-- Badge Overlay (Name - BOTTOM LEFT) -->
+                            <div class="absolute bottom-0 left-0 bg-green-600 text-white font-bold px-3 py-1 text-base rounded-tr-lg shadow-lg">
+                                प्रीमियम टिफिन
+                            </div>
+                            <!-- Price on the image itself (TOP RIGHT) -->
+                            <div class="absolute top-3 right-3 bg-white/90 text-red-700 font-extrabold px-3 py-1 rounded-full text-xl shadow-lg">
+                                ₹100
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <!-- Details -->
+                            <p class="text-base font-semibold text-gray-800">रोटी (6), दाल, सब्ज़ी, चावल, सलाद, मिठाई</p>
+                            <p class="text-sm text-gray-500 mt-1">प्रति टिफिन</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 4. पराठा थाली (ParathaThali_ID) -->
+                    <div class="rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02]">
+                        <!-- Google Drive File ID: 1xEC2havxESTA4ji0lTMN1wC090HoXbxr -->
+                        <div class="item-image-container" style="background-image: url('https://drive.google.com/uc?export=view&id=1xEC2havxESTA4ji0lTMN1wC090HoXbxr');">
+                            
+                            <!-- Name Badge Overlay (BOTTOM RIGHT) -->
+                            <div class="absolute bottom-0 right-0 bg-indigo-600 text-white font-bold px-3 py-1 text-base rounded-tl-lg shadow-lg">
+                                पराठा थाली
+                            </div>
+
+                            <!-- Price on the image itself (TOP LEFT) -->
+                            <div class="absolute top-3 left-3 bg-white/90 text-red-700 font-extrabold px-3 py-1 rounded-full text-xl shadow-lg">
+                                ₹60
+                            </div>
+                            
+                        </div>
+                        <div class="p-4 bg-white">
+                            <!-- Details - UPDATED FOR CLARITY AND CHOICES -->
+                            <p class="text-base font-semibold text-gray-800">
+                                **पसंदीदा 2 पराठे चुनें:** सादा पराठा (घी/बटर लगा) **अथवा** 2 आलू पराठा **अथवा** 2 पनीर पराठा
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1">
+                                यह थाली दही व अचार, सलाद  के साथ परोसी जाएगी।
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Special Items (3x1 Layout) -->
+            <section>
+                <h2 class="text-2xl sm:text-3xl font-semibold text-gray-800 mb-6 border-b-2 pb-2 text-center">स्पेशल आइटम्स</h2>
+                <!-- GRID: md:grid-cols-3 for 3x1 layout -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    
+                    <!-- Paneer Sabzi (PaneerSabzi_ID) -->
+                    <div class="rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02]">
+                        <!-- Google Drive File ID: 1Spijwh4MwpsmC9wayahg8hU3pXTBCvq -->
+                        <div class="item-image-container" style="background-image: url('https://drive.google.com/uc?export=view&id=1Spijwh4MwpsmC9wayahg8hU3pXTBCvq');">
+                            <!-- Badge Overlay -->
+                            <div class="absolute bottom-0 left-0 bg-orange-600 text-white font-bold px-3 py-1 text-base rounded-tr-lg shadow-lg">
+                                पनीर सब्ज़ी
+                            </div>
+                            <!-- Price on the image itself (TOP RIGHT) -->
+                            <div class="absolute top-3 right-3 bg-white/90 text-red-700 font-extrabold px-3 py-1 rounded-full text-xl shadow-lg">
+                                ₹50
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <!-- Details -->
+                            <p class="text-base font-semibold text-gray-800">बटर मसाला, शाही पनीर</p>
+                            <p class="text-sm text-gray-500 mt-1">प्रति प्लेट</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Veg Pulao (VegPulao_ID) -->
+                    <div class="rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02]">
+                        <!-- Google Drive File ID: 1Oa2tcGGj-yqMEypzBMLQY3l99mwm3c5jm -->
+                        <div class="item-image-container" style="background-image: url('https://drive.google.com/uc?export=view&id=1Oa2tcGGj-yqMEypzBMLQY3l99mwm3c5jm');">
+                            <!-- Badge Overlay -->
+                            <div class="absolute bottom-0 left-0 bg-blue-600 text-white font-bold px-3 py-1 text-base rounded-tr-lg shadow-lg">
+                                वेज पुलाव / फ्राइड राइस
+                            </div>
+                            <!-- Price on the image itself (TOP RIGHT) -->
+                            <div class="absolute top-3 right-3 bg-white/90 text-red-700 font-extrabold px-3 py-1 rounded-full text-xl shadow-lg">
+                                ₹45
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <!-- Details -->
+                            <p class="text-base font-semibold text-gray-800">सप्ताह में दो बार उपलब्ध</p>
+                            <p class="text-sm text-gray-500 mt-1">प्रति प्लेट</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Sweet Dish (SweetDish_ID) -->
+                    <div class="rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02]">
+                        <!-- Google Drive File ID: 1Nx2i8xwhlE2Dil48k8cOX8Ol4RRmROslk -->
+                        <div class="item-image-container" style="background-image: url('https://drive.google.com/uc?export=view&id=1Nx2i8xwhlE2Dil48k8cOX8Ol4RRmROslk');">
+                            <!-- Badge Overlay -->
+                            <div class="absolute bottom-0 left-0 bg-purple-600 text-white font-bold px-3 py-1 text-base rounded-tr-lg shadow-lg">
+                                स्वीट डिश
+                            </div>
+                            <!-- Price on the image itself (TOP LEFT) -->
+                            <div class="absolute top-3 left-3 bg-white/90 text-red-700 font-extrabold px-3 py-1 rounded-full text-xl shadow-lg">
+                                ₹25
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <!-- Details -->
+                            <p class="text-base font-semibold text-gray-800">हलवा, खीर, गुलाब जामुन</p>
+                            <p class="text-sm text-gray-500 mt-1">प्रति प्लेट (सप्ताह में एक बार)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Offer Section -->
+        <section class="p-6 sm:p-10">
+            <div class="bg-yellow-100 rounded-xl p-4 text-center mt-6">
+                <p class="text-lg font-bold text-yellow-800">रोटी पर घी या बटर</p>
+                <p class="text-sm text-yellow-700">रोटी पर घी या बटर लगाने के लिए ₹10 अतिरिक्त होंगे।</p>
+            </div>
+            <div class="bg-green-100 rounded-xl p-4 text-center mt-6">
+                <p class="text-sm font-bold text-green-600 mt-2 twinkle-effect">
+                    ऑफ़र: 3 पराठे लेने पर दही (150g) और अचार (₹10) फ़्री या एक पराठा फ़्री!
+                </p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white p-6 text-center rounded-b-3xl mt-4">
+            <p>&copy; 2024 आपकी टिफिन सेवा। सभी अधिकार सुरक्षित।</p>
+        </footer>
+    </div>
+</body>
+</html>
